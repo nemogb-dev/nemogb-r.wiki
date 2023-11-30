@@ -19,7 +19,10 @@
 1. For every category, starting with the most nested:
    1. calculate assignment scores
    2. apply late policy if it exists
-   3. aggregate assignment scores into category grade
+   3. aggregate
+      - assignment scores into category grade
+      - assignment weights into category weight
+      - assignment latenesses into category lateness
 2. apply clobber policy if it exists (replacing one category grade with another)
 3. calculate overall course grades
 4. calculate letter grades
