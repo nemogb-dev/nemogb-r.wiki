@@ -1,0 +1,26 @@
+## read_gs()
+1. read gradescope file from csv into tibble.
+2. set the data type of the columns.
+3. add attributes to object.
+   - assignment column names
+   - id column names
+4. add `gb-df` class to object.
+
+## read_policy()
+1. read `policy.yaml` into R list.
+2. convert the date type of certain elements.
+   - in late policy, HMS, Inf, and -Inf
+3. add attributes to object.
+   - assignment names
+   - category names
+4. add `gb-policy` class to object.
+
+## calculate_grades(gs-df, gb-policy)
+1. For every category, starting with the most nested:
+   1. calculate assignment scores
+   2. apply late policy if it exists
+   3. aggregate assignment scores into category grade
+2. apply clobber policy if it exists (replacing one category grade with another)
+3. calculate overall course grades
+4. calculate letter grades
+   
