@@ -16,14 +16,13 @@
 4. add `gb-policy` class to object.
 
 ## calculate_grades(gs-df, gb-policy)
-1. For every category, starting with the most nested:
+1. For every category (including overall grade), starting with the most nested:
    1. calculate assignment scores
    2. apply late policy if it exists
    3. aggregate
       - assignment scores into category grade
       - assignment weights into category weight
       - assignment latenesses into category lateness
-2. apply clobber policy if it exists (replacing one category grade with another)
-3. calculate overall course grades
-4. calculate letter grades
+2. apply clobber policy if it exists (replacing one category grade with another) --> rerun 1. on dependent subtree
+3. calculate letter grades
    
